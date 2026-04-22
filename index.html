@@ -24,8 +24,8 @@
                 </div>
                 
                 <div class="form-group">
-                    <label for="edad">Edad:</label>
-                    <input type="number" id="edad" min="1" placeholder="Ingrese la edad" required>
+                    <label for="asistencia">Asistencia (%):</label>
+                    <input type="number" id="asistencia" min="0" max="100" placeholder="Ej: 75" required>
                 </div>
                 
                 <div class="form-group">
@@ -40,8 +40,15 @@
         </section>
         
         <section class="results-section">
-            <h2>Lista de Alumnos</h2>
+            <div class="results-header">
+                <h2>Lista de Alumnos</h2>
+                <div class="search-wrapper">
+                    <span class="search-icon">&#128269;</span>
+                    <input type="text" id="buscador" placeholder="Buscar alumno...">
+                </div>
+            </div>
             <div class="controls">
+                <button id="btn-ordenar-alfa" class="btn-secondary">Ordenar Alfabéticamente</button>
                 <button id="btn-ordenar" class="btn-secondary">Ordenar por Promedio</button>
                 <button id="btn-filtrar" class="btn-secondary">Mostrar solo Aprobados</button>
                 <button id="btn-mostrar-todos" class="btn-secondary">Mostrar Todos</button>
@@ -63,6 +70,10 @@
                     <span id="mejor-alumno" class="stat-value">Ninguno</span>
                 </div>
                 <div class="stat-item">
+                    <span class="stat-label">Segundo Mejor Alumno:</span>
+                    <span id="segundo-mejor-alumno" class="stat-value">Ninguno</span>
+                </div>
+                <div class="stat-item">
                     <span class="stat-label">¿Todos Aprobaron?</span>
                     <span id="todos-aprobaron" class="stat-value">No</span>
                 </div>
@@ -75,7 +86,7 @@
     </main>
     
     <footer>
-        <p>&copy; 2026 Sistema Académico. Desarrollado con JavaScript puro por Tomas Lara</p>
+        <p>&copy; 2026 Sistema Académico</p>
     </footer>
     
     <script src="script.js"></script>
